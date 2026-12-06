@@ -1,0 +1,20 @@
+{
+  "name": "fschat",
+  "package": "fschat",
+  "version": "1.0.0",
+  "title": "مكتبة fschat — مكتبة fastchat للغة APL للغة APL",
+  "description": "مكتبة fastchat للغة APL. كلمات عربية للغة APL تلف حزمة fastchat.",
+  "entry": "fschat_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fschat"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fschat"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fschat"
+}
