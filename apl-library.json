@@ -2,7 +2,7 @@
   "name": "fschat",
   "package": "fschat",
   "version": "1.0.0",
-  "title": "مكتبة fschat — مكتبة fastchat للغة APL للغة APL",
+  "title": "مكتبة fschat للغة APL",
   "description": "مكتبة fastchat للغة APL. كلمات عربية للغة APL تلف حزمة fastchat.",
   "entry": "fschat_funcs.py",
   "license": "PSF-2.0",
